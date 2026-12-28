@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gamer's Digest//Gamer's Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gamer's Calendar
+BEGIN:VEVENT
+UID:foxy-dumplings-20270201@gdigest.github.io
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Release: Foxy Dumplings
+DESCRIPTION:Platforms: PC\, PS5\, Xbox Series X|S\, Switch 2\, Switch\nDeve
+ loper: Soft Crunch Games\nPublisher: Soft Crunch Games\nGenre: Management\
+ , Simulation\n\nFrom Gamer's Calendar by Gamer's Digest: https://gdigest.g
+ ithub.io/calendar/
+URL:https://gdigest.github.io/calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gamer's Digest//Gamer's Calendar//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gamer's Calendar
+BEGIN:VEVENT
+UID:mega-squad-survivors-20270203@gdigest.github.io
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Uscita: Mega Squad Survivors
+DESCRIPTION:Piattaforme: PC\nSviluppatore: Plotrick\nPublisher: Plotrick\nG
+ enere: Azione\, Roguelite\n\nDa Gamer's Calendar di Gamer's Digest: https:
+ //gdigest.github.io/calendar/
+URL:https://gdigest.github.io/calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

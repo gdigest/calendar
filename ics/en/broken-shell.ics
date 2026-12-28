@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gamer's Digest//Gamer's Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gamer's Calendar
+BEGIN:VEVENT
+UID:broken-shell-20270114@gdigest.github.io
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Release: Broken Shell
+DESCRIPTION:Platforms: PC\nDeveloper: Foggy Studio\nPublisher: Aroko Game S
+ tudio\, Foggy Studio\nGenre: Adventure\, Puzzle\n\nFrom Gamer's Calendar b
+ y Gamer's Digest: https://gdigest.github.io/calendar/
+URL:https://gdigest.github.io/calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

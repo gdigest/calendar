@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gamer's Digest//Gamer's Calendar//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gamer's Calendar
+BEGIN:VEVENT
+UID:squadron-42-20270630@gdigest.github.io
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Uscita: Squadron 42
+DESCRIPTION:Piattaforme: PC\nSviluppatore: Cloud Imperium Games\nPublisher:
+  Roberts Space Industries\nGenere: Azione\, Simulazione\n\nDa Gamer's Cale
+ ndar di Gamer's Digest: https://gdigest.github.io/calendar/
+URL:https://gdigest.github.io/calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

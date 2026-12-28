@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gamer's Digest//Gamer's Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gamer's Calendar
+BEGIN:VEVENT
+UID:fallgrade-20270127@gdigest.github.io
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Release: Fallgrade
+DESCRIPTION:Platforms: PC\nDeveloper: vladkudas\nPublisher: vladkudas\nGenr
+ e: Adventure\, Puzzle\n\nFrom Gamer's Calendar by Gamer's Digest: https://
+ gdigest.github.io/calendar/
+URL:https://gdigest.github.io/calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

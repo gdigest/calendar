@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gamer's Digest//Gamer's Calendar//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gamer's Calendar
+BEGIN:VEVENT
+DTSTAMP:20261228T000000Z
+UID:sc-arknights-endfield-anniversary-2-0-program-20261229T1130@gdigest.git
+ hub.io
+DTSTART:20261229T113000Z
+DTEND:20261229T123000Z
+SUMMARY:Showcase: Arknights: Endfield 1st Anniversary Celebration and 2.0 P
+ review Special Program
+DESCRIPTION:Organizzazione: GRYPHLINE\nDove guardarlo: YouTube\nSito uffici
+ ale: https://www.gematsu.com/event/arknights-endfield-1st-anniversary-cele
+ bration-and-2-0-preview-special-program\n\nDiretta per il primo anniversar
+ io di Arknights: Endfield\, con le novità della versione 2.0. In inglese\
+ , giapponese\, coreano e cinese tradizionale.\n\nDa Gamer's Calendar di Ga
+ mer's Digest: https://gdigest.github.io/calendar/#showcase
+URL:https://www.gematsu.com/event/arknights-endfield-1st-anniversary-celebr
+ ation-and-2-0-preview-special-program
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Tra 15 minuti: Arknights: Endfield 1st Anniversary Celebration 
+ and 2.0 Preview Special Program
+END:VALARM
+END:VEVENT
+END:VCALENDAR

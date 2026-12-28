@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gamer's Digest//Gamer's Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gamer's Calendar
+BEGIN:VEVENT
+DTSTAMP:20261228T000000Z
+UID:sc-zenless-zone-zero-3-5-program-20261230T1130@gdigest.github.io
+DTSTART:20261230T113000Z
+DTEND:20261230T123000Z
+SUMMARY:Showcase: Zenless Zone Zero Version 3.5 "In Our Times" Special Prog
+ ram
+DESCRIPTION:Organizer: HoYoverse\nWhere to watch: YouTube\, Twitch\, TikTok
+ \nOfficial site: https://www.gematsu.com/event/zenless-zone-zero-version-3
+ -5-in-our-times-special-program\n\nWhat's new in Zenless Zone Zero version
+  3.5\, with a redemption code shown during the stream.\n\nFrom Gamer's Cal
+ endar by Gamer's Digest: https://gdigest.github.io/calendar/#showcase
+URL:https://www.gematsu.com/event/zenless-zone-zero-version-3-5-in-our-time
+ s-special-program
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:In 15 minutes: Zenless Zone Zero Version 3.5 "In Our Times" Spe
+ cial Program
+END:VALARM
+END:VEVENT
+END:VCALENDAR
