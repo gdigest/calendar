@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gamer's Digest//Gamer's Calendar//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gamer's Calendar
+BEGIN:VEVENT
+DTSTAMP:20261228T000000Z
+UID:sc-eastasiasoft-new-year-2027-showcase-20270104T1500@gdigest.github.io
+DTSTART:20270104T150000Z
+DTEND:20270104T151700Z
+SUMMARY:Showcase: eastasiasoft New Year 2027 Showcase
+DESCRIPTION:Organizzazione: eastasiasoft\nDove guardarlo: YouTube\nSito uff
+ iciale: https://www.eastasiasoft.com/\n\n20 giochi in arrivo nei prossimi 
+ mesi su PS5\, Xbox Series\, PS4\, Xbox One\, Switch e PC\, compreso un nuo
+ vo annuncio di Idea Factory. Circa 17 minuti.\n\nDa Gamer's Calendar di Ga
+ mer's Digest: https://gdigest.github.io/calendar/#showcase
+URL:https://www.eastasiasoft.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Tra 15 minuti: eastasiasoft New Year 2027 Showcase
+END:VALARM
+END:VEVENT
+END:VCALENDAR

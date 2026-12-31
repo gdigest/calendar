@@ -11,11 +11,11 @@ DTSTART:20270107T140000Z
 DTEND:20270107T141500Z
 SUMMARY:Showcase: Metroid Ravenous Direct
 DESCRIPTION:Organizzazione: Nintendo\nDove guardarlo: YouTube\nSito ufficia
- le: https://www.nintendo.com/\n\nCirca 15 minuti dedicati interamente a Me
- troid Ravenous\, in uscita il 28 gennaio su Nintendo Switch 2.\n\nDa Gamer
- 's Calendar di Gamer's Digest: https://gdigest.github.io/calendar/#showcas
- e
-URL:https://www.nintendo.com/
+ le: https://www.nintendo.com/us/nintendo-direct/01-07-2027/\n\nCirca 15 mi
+ nuti dedicati interamente a Metroid Ravenous\, in uscita il 28 gennaio su 
+ Nintendo Switch 2.\n\nDa Gamer's Calendar di Gamer's Digest: https://gdige
+ st.github.io/calendar/#showcase
+URL:https://www.nintendo.com/us/nintendo-direct/01-07-2027/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
